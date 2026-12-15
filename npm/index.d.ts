@@ -26,6 +26,7 @@ declare module '@apiverve/domainexpiration' {
 
   interface DomainExpirationData {
       domain:              null | string;
+      registrableDomain:   null | string;
       expirationDate:      Date | null;
       daysToExpiration:    number | null;
       expirationStatus:    null | string;
