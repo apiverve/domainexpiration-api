@@ -35,6 +35,9 @@ namespace APIVerve.API.DomainExpiration
         [JsonProperty("domain")]
         public string Domain { get; set; }
 
+        [JsonProperty("registrableDomain")]
+        public string RegistrableDomain { get; set; }
+
         [JsonProperty("expirationDate")]
         public DateTimeOffset? ExpirationDate { get; set; }
 
