@@ -70,14 +70,15 @@ $client = new Client(
   "error": null,
   "data": {
     "domain": "myspace.com",
+    "registrableDomain": "myspace.com",
     "expirationDate": "2029-02-23T05:00:00Z",
-    "daysToExpiration": 1164,
+    "daysToExpiration": 806,
     "expirationStatus": "healthy",
     "createdDate": "1996-02-22T05:00:00Z",
     "lastUpdatedDate": "2023-01-17T00:16:21Z",
-    "daysSinceLastUpdate": 1064,
-    "domainAgeDays": 10890,
-    "domainAgeYears": 29.8
+    "daysSinceLastUpdate": 1422,
+    "domainAgeDays": 11248,
+    "domainAgeYears": 30.8
   }
 }
 ```
