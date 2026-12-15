@@ -57,6 +57,7 @@ class PremiumInfo {
 
 class DomainexpirationData {
   String? domain;
+  String? registrableDomain;
   String? expirationDate;
   num? daysToExpiration;
   String? expirationStatus;
@@ -68,6 +69,7 @@ class DomainexpirationData {
 
   DomainexpirationData({
     this.domain,
+    this.registrableDomain,
     this.expirationDate,
     this.daysToExpiration,
     this.expirationStatus,
@@ -80,6 +82,7 @@ class DomainexpirationData {
 
   factory DomainexpirationData.fromJson(Map<String, dynamic> json) => DomainexpirationData(
       domain: json['domain'],
+      registrableDomain: json['registrableDomain'],
       expirationDate: json['expirationDate'],
       daysToExpiration: json['daysToExpiration'],
       expirationStatus: json['expirationStatus'],
